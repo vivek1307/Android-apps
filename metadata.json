@@ -1,0 +1,6 @@
+{
+  "name": "Gas Price Finder",
+  "description": "Find the latest nearby gas station fuel prices using your current GPS location or any entered address, powered by live public fuel price APIs.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
